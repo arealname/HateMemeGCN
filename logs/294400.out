@@ -1,0 +1,726 @@
+Sender: LSF System <lsfadmin@gpu07>
+Subject: Job 294400: <ctest> in cluster <cluster_lsf> Done
+
+Job <ctest> was submitted from host <mgtgpu01> by user <chengwenjie> in cluster <cluster_lsf> at Wed Dec 10 15:09:19 2025
+Job was executed on host(s) <gpu07>, in queue <gpu>, as user <chengwenjie> in cluster <cluster_lsf> at Wed Dec 10 15:09:19 2025
+</nfsshare/home/chengwenjie> was used as the home directory.
+</nfsshare/home/chengwenjie/pro/2025/Biye/GNN/SGCN> was used as the working directory.
+Started at Wed Dec 10 15:09:19 2025
+Terminated at Wed Dec 10 15:09:36 2025
+Results reported at Wed Dec 10 15:09:36 2025
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/sh
+#BSUB -m gpu07                    # 明确调度空闲节点
+#BSUB -gpu "num=1:mode=exclusive_process"  # 分配1张GPU卡
+#BSUB -n 1
+#BSUB -q gpu
+#BSUB -o logs/%J.out
+#BSUB -e logs/%J.out
+#BSUB -J ctest
+
+nvidia-smi >>out
+
+python train.py --model_name CMGCN --dataset box_top10 --device "cuda:0"
+
+
+# python boxes_class.py  
+
+# python getViT.py
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   12.62 sec.
+    Max Memory :                                 792 MB
+    Average Memory :                             532.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                54
+    Run time :                                   18 sec.
+    Turnaround time :                            17 sec.
+
+The output (if any) follows:
+
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+A parameter name that contains `beta` will be renamed internally to `bias`. Please use a different name to suppress this warning.
+A parameter name that contains `gamma` will be renamed internally to `weight`. Please use a different name to suppress this warning.
+train.cleaned.only_box_top10_new_2.data.data
+{'text': 'This is a cat sitting on the sofa.', 'label': 1, 'tokens': ['[CLS]', 'this', 'is', 'a', 'cat', 'sitting', 'on', 'the', 'sofa', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 1., 1., 1., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 1., 0., 0., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.4393), tensor(-0.3841), tensor(-0.3136), tensor(-0.4475), tensor(-0.5607), tensor(-0.3650), tensor(-0.2852), tensor(-0.4446), tensor(-0.2973)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.        ],
+       [0.        , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.4393,  0.0358, -0.6442,  ..., -0.6487, -0.0337, -0.5339])), ('box', tensor([-0.3841, -0.6827, -0.6084,  ..., -0.6105, -0.8329, -0.7072])), ('box', tensor([-0.3136, -0.0363, -0.5208,  ..., -0.5227, -0.0874,  0.1239])), ('box', tensor([-0.4475, -0.0077, -0.6542,  ..., -0.6524, -0.4253, -0.7051])), ('box', tensor([-0.5607, -0.0411, -0.7669,  ..., -0.7711, -0.3800, -0.7248])), ('box', tensor([-0.3650, -0.0477, -0.5749,  ..., -0.5782, -0.1430, -0.3194])), ('box', tensor([-0.2852,  0.0629, -0.4972,  ..., -0.5045, -0.2824, -0.2048])), ('box', tensor([-0.4446,  0.0984, -0.6475,  ..., -0.6510, -0.3070, -0.5985])), ('box', tensor([-0.2973,  0.1447, -0.5060,  ..., -0.5091,  0.0188, -0.0047]))]}
+{'text': 'A dog is playing with a ball.', 'label': 0, 'tokens': ['[CLS]', 'a', 'dog', 'is', 'playing', 'with', 'a', 'ball', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.1155), tensor(-0.3166), tensor(-0.6665), tensor(-0.6128), tensor(-0.5865), tensor(-0.7395), tensor(-0.2854), tensor(-0.4180), tensor(-0.7332), tensor(-0.8210)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_text': [('box', tensor([-0.1155, -0.0343, -0.2786,  ..., -0.2855,  0.3124, -0.5456])), ('box', tensor([-0.3166, -0.4322, -0.4922,  ..., -0.4972,  0.0350, -0.8739])), ('box', tensor([-0.6665,  0.0016, -0.8300,  ..., -0.8499, -0.6709, -0.6057])), ('box', tensor([-0.6128, -0.1572, -0.8010,  ..., -0.8111, -0.6620, -0.9964])), ('box', tensor([-0.5865, -0.2196, -0.7621,  ..., -0.7694, -0.2645, -0.6098])), ('box', tensor([-0.7395, -0.6037, -0.8960,  ..., -0.9110, -0.8113, -1.0105])), ('box', tensor([-0.2854,  0.1702, -0.4481,  ..., -0.4661, -0.2277, -0.3738])), ('box', tensor([-0.4180,  0.2164, -0.5933,  ..., -0.6081, -0.2588, -0.2515])), ('box', tensor([-0.7332, -0.5347, -0.8951,  ..., -0.8996, -1.4356, -0.6328])), ('box', tensor([-0.8210, -0.1079, -0.9559,  ..., -0.9757, -0.7096, -0.3350]))]}
+{'text': 'The weather is very nice today.', 'label': 1, 'tokens': ['[CLS]', 'the', 'weather', 'is', 'very', 'nice', 'today', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 0., 1., 1., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 1., 0., 0., 0.],
+       [0., 0., 0., 1., 0., 0., 1., 0., 0.],
+       [0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.0169), tensor(-0.3075), tensor(-0.4992), tensor(-0.2277), tensor(-0.5451), tensor(-0.3579), tensor(-0.7270), tensor(0.0250), tensor(-0.2093), tensor(-0.3029)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.0169,  0.0898, -0.2478,  ..., -0.2600, -0.2106,  0.2004])), ('box', tensor([-0.3075, -0.1125, -0.5531,  ..., -0.5597, -0.4464, -0.6864])), ('box', tensor([-0.4992,  0.0336, -0.7065,  ..., -0.7006, -0.3259, -1.0164])), ('box', tensor([-0.2277,  0.0117, -0.4336,  ..., -0.4368,  0.3005, -0.8881])), ('box', tensor([-0.5451, -0.7242, -0.7938,  ..., -0.8075, -0.7451, -0.0545])), ('box', tensor([-0.3579, -0.3710, -0.6099,  ..., -0.6119,  0.1804, -0.5376])), ('box', tensor([-0.7270, -0.5792, -0.9781,  ..., -0.9965, -1.1344, -1.0865])), ('box', tensor([ 0.0250,  0.0097, -0.2304,  ..., -0.2413,  0.4586,  0.0215])), ('box', tensor([-0.2093, -0.2449, -0.4694,  ..., -0.4747, -0.4464, -0.2085])), ('box', tensor([-0.3029, -0.1663, -0.5314,  ..., -0.5353, -0.4323, -0.6186]))]}
+{'text': 'This is a cat sitting on the sofa.', 'label': 1, 'tokens': ['[CLS]', 'this', 'is', 'a', 'cat', 'sitting', 'on', 'the', 'sofa', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 1., 1., 1., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 1., 0., 0., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.1457), tensor(-0.6159), tensor(-0.1445), tensor(-0.3962), tensor(-0.6677), tensor(-0.3827), tensor(-0.2916), tensor(-0.3635), tensor(-0.6533), tensor(-0.2893)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.1457, -0.5720, -0.3760,  ..., -0.3696,  0.3960,  0.0657])), ('box', tensor([-0.6159, -0.7709, -0.8482,  ..., -0.8573, -0.1337, -0.4065])), ('box', tensor([-0.1445,  0.2703, -0.3487,  ..., -0.3446,  0.4595, -0.1321])), ('box', tensor([-0.3962, -0.6501, -0.6029,  ..., -0.6072, -0.2242, -0.4672])), ('box', tensor([-0.6677, -1.1372, -0.8741,  ..., -0.8873, -0.7508, -0.9676])), ('box', tensor([-0.3827, -0.7598, -0.6274,  ..., -0.6331, -0.8625, -0.2949])), ('box', tensor([-0.2916, -0.7216, -0.5077,  ..., -0.5244, -0.4935,  0.2518])), ('box', tensor([-0.3635,  0.1461, -0.5593,  ..., -0.5662,  0.0631, -0.4017])), ('box', tensor([-0.6533, -1.1905, -0.8354,  ..., -0.8391, -0.2964, -0.2290])), ('box', tensor([-0.2893, -0.4234, -0.4728,  ..., -0.4732,  0.5612, -0.3151]))]}
+{'text': 'A dog is playing with a ball.', 'label': 0, 'tokens': ['[CLS]', 'a', 'dog', 'is', 'playing', 'with', 'a', 'ball', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.4102), tensor(-0.2948), tensor(-0.3529), tensor(-0.3665), tensor(-0.5318), tensor(-0.4270)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.        ],
+       [0.        , 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.05555556, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.        ],
+       [0.        , 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.16666667, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_text': [('box', tensor([-0.4102, -0.3361, -0.6367,  ..., -0.6266, -0.9205, -0.7626])), ('box', tensor([-0.2948, -0.9327, -0.5254,  ..., -0.5196, -0.5245,  0.1376])), ('box', tensor([-0.3529, -0.1361, -0.5938,  ..., -0.5845, -0.7613, -0.6423])), ('box', tensor([-0.3665, -0.1372, -0.5896,  ..., -0.5770, -0.6936, -0.7642])), ('box', tensor([-0.5318, -0.3614, -0.7442,  ..., -0.7296, -1.1008, -0.7329])), ('box', tensor([-0.4270, -0.2779, -0.6510,  ..., -0.6381, -0.7799, -0.7227]))]}
+valid.cleaned.only_box_top10_new_2.data.data
+{'text': 'This is a cat sitting on the sofa.', 'label': 1, 'tokens': ['[CLS]', 'this', 'is', 'a', 'cat', 'sitting', 'on', 'the', 'sofa', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 1., 1., 1., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 1., 0., 0., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.4393), tensor(-0.3841), tensor(-0.3136), tensor(-0.4475), tensor(-0.5607), tensor(-0.3650), tensor(-0.2852), tensor(-0.4446), tensor(-0.2973)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.        ],
+       [0.        , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.4393,  0.0358, -0.6442,  ..., -0.6487, -0.0337, -0.5339])), ('box', tensor([-0.3841, -0.6827, -0.6084,  ..., -0.6105, -0.8329, -0.7072])), ('box', tensor([-0.3136, -0.0363, -0.5208,  ..., -0.5227, -0.0874,  0.1239])), ('box', tensor([-0.4475, -0.0077, -0.6542,  ..., -0.6524, -0.4253, -0.7051])), ('box', tensor([-0.5607, -0.0411, -0.7669,  ..., -0.7711, -0.3800, -0.7248])), ('box', tensor([-0.3650, -0.0477, -0.5749,  ..., -0.5782, -0.1430, -0.3194])), ('box', tensor([-0.2852,  0.0629, -0.4972,  ..., -0.5045, -0.2824, -0.2048])), ('box', tensor([-0.4446,  0.0984, -0.6475,  ..., -0.6510, -0.3070, -0.5985])), ('box', tensor([-0.2973,  0.1447, -0.5060,  ..., -0.5091,  0.0188, -0.0047]))]}
+{'text': 'A dog is playing with a ball.', 'label': 0, 'tokens': ['[CLS]', 'a', 'dog', 'is', 'playing', 'with', 'a', 'ball', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.1155), tensor(-0.3166), tensor(-0.6665), tensor(-0.6128), tensor(-0.5865), tensor(-0.7395), tensor(-0.2854), tensor(-0.4180), tensor(-0.7332), tensor(-0.8210)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_text': [('box', tensor([-0.1155, -0.0343, -0.2786,  ..., -0.2855,  0.3124, -0.5456])), ('box', tensor([-0.3166, -0.4322, -0.4922,  ..., -0.4972,  0.0350, -0.8739])), ('box', tensor([-0.6665,  0.0016, -0.8300,  ..., -0.8499, -0.6709, -0.6057])), ('box', tensor([-0.6128, -0.1572, -0.8010,  ..., -0.8111, -0.6620, -0.9964])), ('box', tensor([-0.5865, -0.2196, -0.7621,  ..., -0.7694, -0.2645, -0.6098])), ('box', tensor([-0.7395, -0.6037, -0.8960,  ..., -0.9110, -0.8113, -1.0105])), ('box', tensor([-0.2854,  0.1702, -0.4481,  ..., -0.4661, -0.2277, -0.3738])), ('box', tensor([-0.4180,  0.2164, -0.5933,  ..., -0.6081, -0.2588, -0.2515])), ('box', tensor([-0.7332, -0.5347, -0.8951,  ..., -0.8996, -1.4356, -0.6328])), ('box', tensor([-0.8210, -0.1079, -0.9559,  ..., -0.9757, -0.7096, -0.3350]))]}
+{'text': 'The weather is very nice today.', 'label': 1, 'tokens': ['[CLS]', 'the', 'weather', 'is', 'very', 'nice', 'today', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 0., 1., 1., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 1., 0., 0., 0.],
+       [0., 0., 0., 1., 0., 0., 1., 0., 0.],
+       [0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.0169), tensor(-0.3075), tensor(-0.4992), tensor(-0.2277), tensor(-0.5451), tensor(-0.3579), tensor(-0.7270), tensor(0.0250), tensor(-0.2093), tensor(-0.3029)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.0169,  0.0898, -0.2478,  ..., -0.2600, -0.2106,  0.2004])), ('box', tensor([-0.3075, -0.1125, -0.5531,  ..., -0.5597, -0.4464, -0.6864])), ('box', tensor([-0.4992,  0.0336, -0.7065,  ..., -0.7006, -0.3259, -1.0164])), ('box', tensor([-0.2277,  0.0117, -0.4336,  ..., -0.4368,  0.3005, -0.8881])), ('box', tensor([-0.5451, -0.7242, -0.7938,  ..., -0.8075, -0.7451, -0.0545])), ('box', tensor([-0.3579, -0.3710, -0.6099,  ..., -0.6119,  0.1804, -0.5376])), ('box', tensor([-0.7270, -0.5792, -0.9781,  ..., -0.9965, -1.1344, -1.0865])), ('box', tensor([ 0.0250,  0.0097, -0.2304,  ..., -0.2413,  0.4586,  0.0215])), ('box', tensor([-0.2093, -0.2449, -0.4694,  ..., -0.4747, -0.4464, -0.2085])), ('box', tensor([-0.3029, -0.1663, -0.5314,  ..., -0.5353, -0.4323, -0.6186]))]}
+{'text': 'This is a cat sitting on the sofa.', 'label': 1, 'tokens': ['[CLS]', 'this', 'is', 'a', 'cat', 'sitting', 'on', 'the', 'sofa', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 1., 1., 1., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 1., 0., 0., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.1457), tensor(-0.6159), tensor(-0.1445), tensor(-0.3962), tensor(-0.6677), tensor(-0.3827), tensor(-0.2916), tensor(-0.3635), tensor(-0.6533), tensor(-0.2893)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.1457, -0.5720, -0.3760,  ..., -0.3696,  0.3960,  0.0657])), ('box', tensor([-0.6159, -0.7709, -0.8482,  ..., -0.8573, -0.1337, -0.4065])), ('box', tensor([-0.1445,  0.2703, -0.3487,  ..., -0.3446,  0.4595, -0.1321])), ('box', tensor([-0.3962, -0.6501, -0.6029,  ..., -0.6072, -0.2242, -0.4672])), ('box', tensor([-0.6677, -1.1372, -0.8741,  ..., -0.8873, -0.7508, -0.9676])), ('box', tensor([-0.3827, -0.7598, -0.6274,  ..., -0.6331, -0.8625, -0.2949])), ('box', tensor([-0.2916, -0.7216, -0.5077,  ..., -0.5244, -0.4935,  0.2518])), ('box', tensor([-0.3635,  0.1461, -0.5593,  ..., -0.5662,  0.0631, -0.4017])), ('box', tensor([-0.6533, -1.1905, -0.8354,  ..., -0.8391, -0.2964, -0.2290])), ('box', tensor([-0.2893, -0.4234, -0.4728,  ..., -0.4732,  0.5612, -0.3151]))]}
+{'text': 'A dog is playing with a ball.', 'label': 0, 'tokens': ['[CLS]', 'a', 'dog', 'is', 'playing', 'with', 'a', 'ball', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.4102), tensor(-0.2948), tensor(-0.3529), tensor(-0.3665), tensor(-0.5318), tensor(-0.4270)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.        ],
+       [0.        , 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.05555556, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.        ],
+       [0.        , 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.16666667, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_text': [('box', tensor([-0.4102, -0.3361, -0.6367,  ..., -0.6266, -0.9205, -0.7626])), ('box', tensor([-0.2948, -0.9327, -0.5254,  ..., -0.5196, -0.5245,  0.1376])), ('box', tensor([-0.3529, -0.1361, -0.5938,  ..., -0.5845, -0.7613, -0.6423])), ('box', tensor([-0.3665, -0.1372, -0.5896,  ..., -0.5770, -0.6936, -0.7642])), ('box', tensor([-0.5318, -0.3614, -0.7442,  ..., -0.7296, -1.1008, -0.7329])), ('box', tensor([-0.4270, -0.2779, -0.6510,  ..., -0.6381, -0.7799, -0.7227]))]}
+test.cleaned.only_box_top10_new_2.data.data
+{'text': 'This is a cat sitting on the sofa.', 'label': 1, 'tokens': ['[CLS]', 'this', 'is', 'a', 'cat', 'sitting', 'on', 'the', 'sofa', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 1., 1., 1., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 1., 0., 0., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.4393), tensor(-0.3841), tensor(-0.3136), tensor(-0.4475), tensor(-0.5607), tensor(-0.3650), tensor(-0.2852), tensor(-0.4446), tensor(-0.2973)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.        ],
+       [0.        , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.4393,  0.0358, -0.6442,  ..., -0.6487, -0.0337, -0.5339])), ('box', tensor([-0.3841, -0.6827, -0.6084,  ..., -0.6105, -0.8329, -0.7072])), ('box', tensor([-0.3136, -0.0363, -0.5208,  ..., -0.5227, -0.0874,  0.1239])), ('box', tensor([-0.4475, -0.0077, -0.6542,  ..., -0.6524, -0.4253, -0.7051])), ('box', tensor([-0.5607, -0.0411, -0.7669,  ..., -0.7711, -0.3800, -0.7248])), ('box', tensor([-0.3650, -0.0477, -0.5749,  ..., -0.5782, -0.1430, -0.3194])), ('box', tensor([-0.2852,  0.0629, -0.4972,  ..., -0.5045, -0.2824, -0.2048])), ('box', tensor([-0.4446,  0.0984, -0.6475,  ..., -0.6510, -0.3070, -0.5985])), ('box', tensor([-0.2973,  0.1447, -0.5060,  ..., -0.5091,  0.0188, -0.0047]))]}
+{'text': 'A dog is playing with a ball.', 'label': 0, 'tokens': ['[CLS]', 'a', 'dog', 'is', 'playing', 'with', 'a', 'ball', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.1155), tensor(-0.3166), tensor(-0.6665), tensor(-0.6128), tensor(-0.5865), tensor(-0.7395), tensor(-0.2854), tensor(-0.4180), tensor(-0.7332), tensor(-0.8210)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_text': [('box', tensor([-0.1155, -0.0343, -0.2786,  ..., -0.2855,  0.3124, -0.5456])), ('box', tensor([-0.3166, -0.4322, -0.4922,  ..., -0.4972,  0.0350, -0.8739])), ('box', tensor([-0.6665,  0.0016, -0.8300,  ..., -0.8499, -0.6709, -0.6057])), ('box', tensor([-0.6128, -0.1572, -0.8010,  ..., -0.8111, -0.6620, -0.9964])), ('box', tensor([-0.5865, -0.2196, -0.7621,  ..., -0.7694, -0.2645, -0.6098])), ('box', tensor([-0.7395, -0.6037, -0.8960,  ..., -0.9110, -0.8113, -1.0105])), ('box', tensor([-0.2854,  0.1702, -0.4481,  ..., -0.4661, -0.2277, -0.3738])), ('box', tensor([-0.4180,  0.2164, -0.5933,  ..., -0.6081, -0.2588, -0.2515])), ('box', tensor([-0.7332, -0.5347, -0.8951,  ..., -0.8996, -1.4356, -0.6328])), ('box', tensor([-0.8210, -0.1079, -0.9559,  ..., -0.9757, -0.7096, -0.3350]))]}
+{'text': 'The weather is very nice today.', 'label': 1, 'tokens': ['[CLS]', 'the', 'weather', 'is', 'very', 'nice', 'today', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 0., 1., 1., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 1., 0., 0., 0.],
+       [0., 0., 0., 1., 0., 0., 1., 0., 0.],
+       [0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.0169), tensor(-0.3075), tensor(-0.4992), tensor(-0.2277), tensor(-0.5451), tensor(-0.3579), tensor(-0.7270), tensor(0.0250), tensor(-0.2093), tensor(-0.3029)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.07692308, 0.07692308, 0.07692308, 0.07692308,
+        0.07692308, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.0169,  0.0898, -0.2478,  ..., -0.2600, -0.2106,  0.2004])), ('box', tensor([-0.3075, -0.1125, -0.5531,  ..., -0.5597, -0.4464, -0.6864])), ('box', tensor([-0.4992,  0.0336, -0.7065,  ..., -0.7006, -0.3259, -1.0164])), ('box', tensor([-0.2277,  0.0117, -0.4336,  ..., -0.4368,  0.3005, -0.8881])), ('box', tensor([-0.5451, -0.7242, -0.7938,  ..., -0.8075, -0.7451, -0.0545])), ('box', tensor([-0.3579, -0.3710, -0.6099,  ..., -0.6119,  0.1804, -0.5376])), ('box', tensor([-0.7270, -0.5792, -0.9781,  ..., -0.9965, -1.1344, -1.0865])), ('box', tensor([ 0.0250,  0.0097, -0.2304,  ..., -0.2413,  0.4586,  0.0215])), ('box', tensor([-0.2093, -0.2449, -0.4694,  ..., -0.4747, -0.4464, -0.2085])), ('box', tensor([-0.3029, -0.1663, -0.5314,  ..., -0.5353, -0.4323, -0.6186]))]}
+{'text': 'This is a cat sitting on the sofa.', 'label': 1, 'tokens': ['[CLS]', 'this', 'is', 'a', 'cat', 'sitting', 'on', 'the', 'sofa', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 1., 1., 1., 0., 0., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 1., 0., 0., 0., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.1457), tensor(-0.6159), tensor(-0.1445), tensor(-0.3962), tensor(-0.6677), tensor(-0.3827), tensor(-0.2916), tensor(-0.3635), tensor(-0.6533), tensor(-0.2893)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.        ],
+       [0.        , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.0625    , 0.0625    , 0.0625    , 0.0625    ,
+        0.0625    , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.14285715, 0.14285715, 0.14285715, 0.14285715,
+        0.14285715, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [], 'box_text': [('box', tensor([-0.1457, -0.5720, -0.3760,  ..., -0.3696,  0.3960,  0.0657])), ('box', tensor([-0.6159, -0.7709, -0.8482,  ..., -0.8573, -0.1337, -0.4065])), ('box', tensor([-0.1445,  0.2703, -0.3487,  ..., -0.3446,  0.4595, -0.1321])), ('box', tensor([-0.3962, -0.6501, -0.6029,  ..., -0.6072, -0.2242, -0.4672])), ('box', tensor([-0.6677, -1.1372, -0.8741,  ..., -0.8873, -0.7508, -0.9676])), ('box', tensor([-0.3827, -0.7598, -0.6274,  ..., -0.6331, -0.8625, -0.2949])), ('box', tensor([-0.2916, -0.7216, -0.5077,  ..., -0.5244, -0.4935,  0.2518])), ('box', tensor([-0.3635,  0.1461, -0.5593,  ..., -0.5662,  0.0631, -0.4017])), ('box', tensor([-0.6533, -1.1905, -0.8354,  ..., -0.8391, -0.2964, -0.2290])), ('box', tensor([-0.2893, -0.4234, -0.4728,  ..., -0.4732,  0.5612, -0.3151]))]}
+{'text': 'A dog is playing with a ball.', 'label': 0, 'tokens': ['[CLS]', 'a', 'dog', 'is', 'playing', 'with', 'a', 'ball', '.', '[SEP]'], 'graph': array([[1., 0., 0., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 0., 0., 0., 0., 0., 0.],
+       [0., 1., 1., 0., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 0., 1., 1., 0., 0., 0., 0., 0.],
+       [0., 0., 1., 1., 1., 1., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 1., 1., 0., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 0., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 0., 1., 1., 1., 0., 0.],
+       [0., 0., 0., 0., 1., 0., 0., 0., 1., 0.],
+       [0., 0., 0., 0., 0., 0., 0., 0., 0., 1.]], dtype=float32), 'box_tokens': [['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_vit': [tensor(-0.4102), tensor(-0.2948), tensor(-0.3529), tensor(-0.3665), tensor(-0.5318), tensor(-0.4270)], 'image_graph': array([[0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.        ],
+       [0.        , 0.1       , 0.1       , 0.1       , 0.1       ,
+        0.1       , 0.1       , 0.        ],
+       [0.        , 0.05555556, 0.05555556, 0.05555556, 0.05555556,
+        0.05555556, 0.05555556, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.06666667, 0.06666667, 0.06666667, 0.06666667,
+        0.06666667, 0.06666667, 0.        ],
+       [0.        , 0.16666667, 0.16666667, 0.16666667, 0.16666667,
+        0.16666667, 0.16666667, 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ],
+       [0.        , 0.        , 0.        , 0.        , 0.        ,
+        0.        , 0.        , 0.        ]], dtype=float32), 'flags': [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False], 'flag': False, 'word': [['box'], ['box'], ['box'], ['box'], ['box'], ['box']], 'box_text': [('box', tensor([-0.4102, -0.3361, -0.6367,  ..., -0.6266, -0.9205, -0.7626])), ('box', tensor([-0.2948, -0.9327, -0.5254,  ..., -0.5196, -0.5245,  0.1376])), ('box', tensor([-0.3529, -0.1361, -0.5938,  ..., -0.5845, -0.7613, -0.6423])), ('box', tensor([-0.3665, -0.1372, -0.5896,  ..., -0.5770, -0.6936, -0.7642])), ('box', tensor([-0.5318, -0.3614, -0.7442,  ..., -0.7296, -1.1008, -0.7329])), ('box', tensor([-0.4270, -0.2779, -0.6510,  ..., -0.6381, -0.7799, -0.7227]))]}
+cuda memory allocated: 456613888
+> n_trainable_params: 113234042, n_nontrainable_params: 0
+> training arguments:
+>>> model_name: CMGCN
+>>> dataset: box_top10
+>>> optimizer: <class 'torch.optim.adam.Adam'>
+>>> initializer: <function xavier_uniform_ at 0x15364118d900>
+>>> lr: 0.001
+>>> dropout: 0.1
+>>> l2reg: 1e-05
+>>> num_epoch: 100
+>>> batch_size: 32
+>>> log_step: 20
+>>> pretrained_bert_name: /nfsshare/home/chengwenjie/pro/2025/local_models/bert-base-uncased
+>>> max_seq_len: 50
+>>> polarities_dim: 2
+>>> patience: 5
+>>> device: cuda:0
+>>> seed: 777
+>>> repeat: 1
+>>> path: ./saved_state
+>>> pre: 
+>>> model_path: 
+>>> macro_f1: False
+>>> hidden_dim: 300
+>>> bert_dim: 768
+>>> model_class: <class 'models.CMGCN.CMGCN'>
+>>> dataset_file: {'train': 'train.cleaned.only_box_top10_new_2.data', 'test': 'test.cleaned.only_box_top10_new_2.data', 'val': 'valid.cleaned.only_box_top10_new_2.data'}
+>>> inputs_cols: ['bert_indices', 'graph', 'box_vit']
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 0
+loss: 0.6747, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 1
+loss: 0.6568, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 2
+loss: 0.6288, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 3
+loss: 0.6093, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 4
+loss: 0.5745, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 5
+loss: 0.5468, acc: 0.6000
+>> early stop.
+Warning: saved model file ./saved_state/CMGCN_box_top10.pt not found. Using last model state.
+0.8 0.7619047619047619 0.875 0.75
+0.8 0.8571428571428571 0.75 1.0
+0.8 0.7619047619047619 0.875 0.75
+0.8 0.8571428571428571 0.75 1.0

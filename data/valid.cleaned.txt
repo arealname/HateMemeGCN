@@ -1,0 +1,5 @@
+["img_2025_0", "This is a cat sitting on the sofa.",1]
+["img_2025_1", "A dog is playing with a ball.",0]
+["img_2025_2", "The weather is very nice today.",1]
+["img_2025_3", "This is a cat sitting on the sofa.",1]
+["img_2025_4", "A dog is playing with a ball.",0]

@@ -1,0 +1,47 @@
+cuda memory allocated: 456613888
+> n_trainable_params: 113234042, n_nontrainable_params: 0
+> training arguments:
+>>> model_name: CMGCN
+>>> dataset: box_top10
+>>> optimizer: <class 'torch.optim.adam.Adam'>
+>>> initializer: <function xavier_uniform_ at 0x15364118d900>
+>>> lr: 0.001
+>>> dropout: 0.1
+>>> l2reg: 1e-05
+>>> num_epoch: 100
+>>> batch_size: 32
+>>> log_step: 20
+>>> pretrained_bert_name: /nfsshare/home/chengwenjie/pro/2025/local_models/bert-base-uncased
+>>> max_seq_len: 50
+>>> polarities_dim: 2
+>>> patience: 5
+>>> device: cuda:0
+>>> seed: 777
+>>> repeat: 1
+>>> path: ./saved_state
+>>> pre: 
+>>> model_path: 
+>>> macro_f1: False
+>>> hidden_dim: 300
+>>> bert_dim: 768
+>>> model_class: <class 'models.CMGCN.CMGCN'>
+>>> dataset_file: {'train': 'train.cleaned.only_box_top10_new_2.data', 'test': 'test.cleaned.only_box_top10_new_2.data', 'val': 'valid.cleaned.only_box_top10_new_2.data'}
+>>> inputs_cols: ['bert_indices', 'graph', 'box_vit']
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 0
+loss: 0.6747, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 1
+loss: 0.6568, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 2
+loss: 0.6288, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 3
+loss: 0.6093, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 4
+loss: 0.5745, acc: 0.6000
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+epoch: 5
+loss: 0.5468, acc: 0.6000

@@ -1,0 +1,53 @@
+Sender: LSF System <lsfadmin@gpu07>
+Subject: Job 294335: <ctest> in cluster <cluster_lsf> Done
+
+Job <ctest> was submitted from host <mgtgpu01> by user <chengwenjie> in cluster <cluster_lsf> at Wed Dec 10 12:13:15 2025
+Job was executed on host(s) <gpu07>, in queue <gpu>, as user <chengwenjie> in cluster <cluster_lsf> at Wed Dec 10 12:13:16 2025
+</nfsshare/home/chengwenjie> was used as the home directory.
+</nfsshare/home/chengwenjie/pro/2025/Biye/GNN/SGCN> was used as the working directory.
+Started at Wed Dec 10 12:13:16 2025
+Terminated at Wed Dec 10 12:13:30 2025
+Results reported at Wed Dec 10 12:13:30 2025
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/sh
+#BSUB -m gpu07                    # 明确调度空闲节点
+#BSUB -gpu "num=1:mode=exclusive_process"  # 分配1张GPU卡
+#BSUB -n 1
+#BSUB -q gpu
+#BSUB -o logs/%J.out
+#BSUB -e logs/%J.out
+#BSUB -J ctest
+
+nvidia-smi >>out
+
+# python train.py --model_name CMGCN --dataset box_top10 --device "cuda:0"
+
+
+# python boxes_class.py  
+
+python getViT.py
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   29.12 sec.
+    Max Memory :                                 689 MB
+    Average Memory :                             520.50 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                53
+    Run time :                                   18 sec.
+    Turnaround time :                            15 sec.
+
+The output (if any) follows:
+
+(224, 224)
+  0%|          | 0/5 [00:00<?, ?it/s] 20%|██        | 1/5 [00:01<00:07,  1.78s/it] 40%|████      | 2/5 [00:02<00:02,  1.16it/s] 60%|██████    | 3/5 [00:02<00:01,  1.68it/s] 80%|████████  | 4/5 [00:02<00:00,  2.11it/s]100%|██████████| 5/5 [00:02<00:00,  2.55it/s]100%|██████████| 5/5 [00:02<00:00,  1.78it/s]

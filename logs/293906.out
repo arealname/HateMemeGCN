@@ -1,0 +1,52 @@
+Sender: LSF System <lsfadmin@gpu07>
+Subject: Job 293906: <ctest> in cluster <cluster_lsf> Done
+
+Job <ctest> was submitted from host <mgtgpu01> by user <chengwenjie> in cluster <cluster_lsf> at Mon Dec  8 19:13:16 2025
+Job was executed on host(s) <gpu07>, in queue <gpu>, as user <chengwenjie> in cluster <cluster_lsf> at Mon Dec  8 19:13:16 2025
+</nfsshare/home/chengwenjie> was used as the home directory.
+</nfsshare/home/chengwenjie/pro/2025/Biye/GNN/SGCN> was used as the working directory.
+Started at Mon Dec  8 19:13:16 2025
+Terminated at Mon Dec  8 19:13:33 2025
+Results reported at Mon Dec  8 19:13:33 2025
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/sh
+#BSUB -m gpu07                    # 明确调度空闲节点
+#BSUB -gpu "num=1:mode=exclusive_process"  # 分配1张GPU卡
+#BSUB -n 1
+#BSUB -q gpu
+#BSUB -o logs/%J.out
+#BSUB -e logs/%J.out
+#BSUB -J ctest
+
+nvidia-smi >>out
+
+# python train.py --model_name CMGCN --dataset box_top10 --device "cuda:0"
+
+
+python box.py  
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   25.69 sec.
+    Max Memory :                                 657 MB
+    Average Memory :                             454.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                77
+    Run time :                                   17 sec.
+    Turnaround time :                            17 sec.
+
+The output (if any) follows:
+
+  0%|          | 0/5 [00:00<?, ?it/s]  0%|          | 0/5 [00:01<?, ?it/s]
+Visualized img_2025_2.jpg
+Boxes saved to boxes_pytorch.pkl
